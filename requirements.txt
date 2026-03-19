@@ -1,0 +1,22 @@
+opencv-python
+numpy
+requests
+google-generativeai
+google-genai
+python-dotenv
+pillow
+pyttsx3
+matplotlib
+gtts
+# API dependencies (install separately: pip install -r api/requirements.txt)
+fastapi
+uvicorn[standard]
+python-multipart
+python-jose[cryptography]
+PyJWT
+passlib[bcrypt]
+pydantic
+pydantic[email]
+email-validator
+firebase-admin
+

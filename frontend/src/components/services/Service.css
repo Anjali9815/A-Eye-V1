@@ -1,0 +1,147 @@
+.service-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 0 20px;
+}
+
+.service-container .card {
+  margin-bottom: 2rem;
+}
+
+.service-container h2 {
+  color: var(--primary-color);
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.service-container h2 i {
+  font-size: 1.5rem;
+}
+
+.service-container > .card > p {
+  color: var(--text-secondary);
+  margin-bottom: 2rem;
+}
+
+.result-container {
+  margin-top: 2rem;
+  padding: 1.5rem;
+  background: var(--light-bg);
+  border-radius: 12px;
+}
+
+.result-title {
+  margin-bottom: 1.5rem;
+  color: var(--primary-color);
+}
+
+.result-item {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+}
+
+.result-item h4 {
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.result-item ul {
+  margin-left: 1.5rem;
+  margin-top: 0.5rem;
+}
+
+.result-item ul li {
+  margin-bottom: 0.5rem;
+}
+
+.result-item.toast {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-left: 4px solid;
+}
+
+.result-item.toast.success {
+  border-left-color: var(--success-color);
+}
+
+.result-item.toast.error {
+  border-left-color: var(--danger-color);
+}
+
+.result-item.toast.info {
+  border-left-color: var(--primary-color);
+}
+
+.form-hint {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.mode-params {
+  background: var(--light-bg);
+  padding: 1.5rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-color);
+}
+
+.info-box {
+  background: rgba(99, 102, 241, 0.1);
+  border-left: 4px solid var(--primary-color);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.info-box i {
+  color: var(--primary-color);
+  margin-top: 0.25rem;
+}
+
+.info-box p {
+  margin: 0;
+  color: var(--text-primary);
+  line-height: 1.6;
+}
+
+.samples-list {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.sample-item {
+  background: white;
+  padding: 1rem;
+  border-radius: 6px;
+  border-left: 3px solid var(--primary-color);
+}
+
+.sample-item strong {
+  color: var(--primary-color);
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.sample-item p {
+  margin: 0.5rem 0;
+  color: var(--text-primary);
+}
+
+.sample-item small {
+  color: var(--text-secondary);
+  font-size: 0.85rem;
+}
+

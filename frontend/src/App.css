@@ -1,0 +1,12 @@
+main {
+  min-height: calc(100vh - 80px);
+}
+
+footer {
+  background: var(--dark-bg);
+  color: white;
+  text-align: center;
+  padding: 2rem;
+  margin-top: 4rem;
+}
+
